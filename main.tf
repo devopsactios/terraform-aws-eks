@@ -7,8 +7,9 @@ resource "aws_eks_cluster" "main" {
   vpc_config {
     subnet_ids              = var.private_subnet_ids
     endpoint_private_access = true
-    endpoint_public_access  = false
+    endpoint_public_access  = true
     security_group_ids = var.cluster_security_group_ids
+    public_access_cidrs = ["152.57.161.194/32"]
   }
 
   access_config {

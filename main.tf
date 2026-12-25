@@ -9,7 +9,7 @@ resource "aws_eks_cluster" "main" {
     endpoint_private_access = true
     endpoint_public_access  = true
     security_group_ids = var.cluster_security_group_ids
-    public_access_cidrs = ["152.57.229.92/32"]
+    public_access_cidrs = ["152.57.159.21/32"]
   }
 
   access_config {

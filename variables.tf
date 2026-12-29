@@ -71,3 +71,8 @@ variable "node_max_size" {
   type    = number
   default = 4
 }
+
+variable "public_access_cidrs" {
+  description = "Allowed CIDR blocks for EKS public API access"
+  type        = list(string)
+}
